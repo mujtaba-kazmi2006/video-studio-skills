@@ -59,5 +59,5 @@ shared/fonts/     free (OFL) fonts
 ```
 
 ## Licences
-This pack © its owner — private, licensed to the client it was shared with; not for redistribution.
+This pack © Mujtaba Kazmi — all rights reserved. You may use it to make your own videos; do not redistribute or resell it.
 Third-party engines keep their own MIT licences (`THIRD_PARTY.md`); fonts are SIL OFL; bundled sound effects are CC0.
