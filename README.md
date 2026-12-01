@@ -20,7 +20,7 @@ Python 3.10+, Node 22+, FFmpeg (full build), Chrome or Edge.
 Windows quick install: `winget install Git.Git Python.Python.3.12 OpenJS.NodeJS.LTS Gyan.FFmpeg`
 
 ```bash
-git clone https://github.com/<owner>/video-studio-skills ~/video-studio-skills
+git clone https://github.com/mujtaba-kazmi2006/video-studio-skills ~/video-studio-skills
 cd ~/video-studio-skills
 bash install.sh --deps        # links the skills into ~/.claude/skills, installs packages, checks your tools
 ```
@@ -31,7 +31,7 @@ Then:
 
 Plugin route instead of install.sh (Claude Code):
 ```
-/plugin marketplace add <owner>/video-studio-skills
+/plugin marketplace add mujtaba-kazmi2006/video-studio-skills
 /plugin install video-studio-skills@video-studio-skills
 ```
 

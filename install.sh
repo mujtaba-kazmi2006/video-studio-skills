@@ -4,7 +4,7 @@
 #   bash install.sh --project DIR   link them into DIR/.claude/skills instead (one project only)
 #   bash install.sh --deps          also install faster-whisper + npm packages (paper-reel, bang exporter) + check node/ffmpeg/python
 #   bash install.sh --uninstall     remove the links this script made
-# (Plugin route instead: /plugin marketplace add <owner>/video-studio-skills ; /plugin install video-studio-skills)
+# (Plugin route instead: /plugin marketplace add mujtaba-kazmi2006/video-studio-skills ; /plugin install video-studio-skills)
 set -euo pipefail
 REPO="$(cd "$(dirname "$0")" && pwd -P)"
 DEST="$HOME/.claude/skills"; DEPS=0; UNINSTALL=0
