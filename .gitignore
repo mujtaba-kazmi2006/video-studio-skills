@@ -1,0 +1,17 @@
+.env
+*.env.local
+brand/
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+out/
+renders/
+frames/
+_work/
+dist/
+*.mp4
+*.mov
+.DS_Store
+Thumbs.db
+tools/bang/package-lock.json

@@ -1,0 +1,7 @@
+{
+  "name": "video-studio-bang-export",
+  "private": true,
+  "type": "module",
+  "description": "Frame exporter for bang-motion projects (uses the system Chrome)",
+  "dependencies": { "puppeteer-core": "^24.0.0" }
+}

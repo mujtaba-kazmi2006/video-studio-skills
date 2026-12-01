@@ -1,0 +1,7 @@
+{
+  "name": "video-studio-skills",
+  "version": "1.0.0",
+  "description": "Turns Claude Code into a video editor and motion-graphics studio: bulk short-form editing with animated captions, AI voiceover, and five animation engines.",
+  "author": { "name": "Mujtaba Kazmi" },
+  "keywords": ["video", "shorts", "captions", "reels", "motion-graphics", "tts"]
+}

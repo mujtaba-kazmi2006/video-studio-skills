@@ -1,0 +1,10 @@
+{
+  "name": "box",
+  "about": "Condensed uppercase words on a dark box, active word in a bright accent. Strong on busy backgrounds.",
+  "font_file": "Anton-Regular.ttf", "font_name": "Anton", "font_size": 96, "letter_spacing": 1,
+  "style": "box", "uppercase": true, "box_color": "#0D0D0D",
+  "text_color": "#FFFFFF", "highlight_color": "#FF4D6D", "emphasis_color": "#FFD23F",
+  "pop": 110, "words_per_chunk": 3, "max_chars": 18, "caption_margin": 560,
+  "hook_font_file": "Anton-Regular.ttf", "hook_font_name": "Anton", "hook_size": 92,
+  "hook_text_color": "#0D0D0D", "hook_box_color": "#FFFFFF"
+}

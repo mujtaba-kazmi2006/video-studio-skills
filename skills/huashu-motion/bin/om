@@ -1,0 +1,7 @@
+#!/bin/sh
+# Runs the huashu-motion CLI vendored in this repo (vendor/huashu-motion); falls back to the npm package.
+DIR="$(cd "$(dirname "$0")" && pwd -P)"
+for c in "$DIR/../../../vendor/huashu-motion/cli/om.js" "${VIDEO_STUDIO_SKILLS:-/nonexistent}/vendor/huashu-motion/cli/om.js" "$DIR/../../../cli/om.js"; do
+  [ -f "$c" ] && exec node "$c" "$@"
+done
+exec npx --yes huashu-motion "$@"

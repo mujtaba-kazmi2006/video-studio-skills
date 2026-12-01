@@ -1,0 +1,11 @@
+{
+  "name": "video-studio-skills",
+  "owner": { "name": "Mujtaba Kazmi" },
+  "plugins": [
+    {
+      "name": "video-studio-skills",
+      "source": "./",
+      "description": "Video editing + motion-graphics skills: shorts-editor (bulk captions and light edits), video-director, Gemini voiceover, paper-reel, Lemo-Opuscar, huashu-motion, bang-motion, Openverse sounds."
+    }
+  ]
+}
